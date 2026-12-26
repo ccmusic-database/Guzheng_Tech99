@@ -1,6 +1,6 @@
 # 古筝演奏技法逐帧检测器 WebUI
-[![license](https://img.shields.io/github/license/monetjoe/Guzheng_Tech99.svg)](./LICENSE)
-[![auto-sync](https://github.com/monetjoe/Guzheng_Tech99/actions/workflows/auto-sync.yml/badge.svg)](https://github.com/monetjoe/Guzheng_Tech99/actions/workflows/auto-sync.yml)
+[![license](https://img.shields.io/github/license/ccmusic-database/Guzheng_Tech99.svg)](./LICENSE)
+[![auto-sync](https://github.com/ccmusic-database/Guzheng_Tech99/actions/workflows/auto-sync.yml/badge.svg)](https://github.com/ccmusic-database/Guzheng_Tech99/actions/workflows/auto-sync.yml)
 [![hf](https://img.shields.io/badge/huggingface-Guzheng__Tech99-ffd21e.svg)](https://huggingface.co/spaces/ccmusic-database/Guzheng_Tech99)
 [![ms](https://img.shields.io/badge/modelscope-Guzheng__Tech99-624aff.svg)](https://modelscope.cn/studios/ccmusic-database/Guzheng_Tech99)
 
